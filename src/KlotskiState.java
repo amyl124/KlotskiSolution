@@ -1,8 +1,5 @@
 import java.util.zip.CRC32;
 
-/**
- * Created by diling on 9/1/22.
- */
 public class KlotskiState extends Object {
 
     private int[][] state;
