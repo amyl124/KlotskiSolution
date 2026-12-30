@@ -2,9 +2,6 @@ import java.util.HashSet;
 import java.util.LinkedList;
 import java.util.Queue;
 
-/**
- * Created by diling on 8/13/22.
- */
 public class  Main {
     private static final int BOARD_WIDTH = 4;
     private static final int BOARD_HEIGHT = 5;
